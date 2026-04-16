@@ -1,0 +1,39 @@
+# Python
+*.py[cod]
+__pycache__/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+dist/
+build/
+
+# Virtual environments
+/.venv/
+venv/
+
+# Environment variables (keep secrets out of git)
+.env
+.env.*
+
+# Databases / logs
+*.sqlite3
+*.sqlite
+*.db
+*.log
+
+# Node (frontend)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
